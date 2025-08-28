@@ -1,1 +1,1 @@
-# skul-bukol
+# IT-3C (IT ELEC 1)
